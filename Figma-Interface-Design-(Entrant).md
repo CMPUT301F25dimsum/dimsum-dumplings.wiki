@@ -5,7 +5,7 @@
 The user may navigate to this menu via the footer.
 
 When the entrant opens the app for the first time, they will be prompted to sign up. If they already have an account, they will be logged in automatically. 
-> * The software shall let users create an account to register for events.
+> * The software shall let users create an account to register for events
 > * Device identification instead of password
 
 This brings the entrant to the 'events' page, where they can sort events by availability and filter tags. 
