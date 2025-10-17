@@ -23,13 +23,15 @@ Figma interface storyboard
 > UserBacklog  
 GitHub Issues  
 Figma interface design  
-Figma interface storyboard 
+Figma interface storyboard  
+Wiki
 
 ### wjlee1
 > UserBacklog  
 GitHub Issues  
 Figma interface design  
-Figma interface storyboard 
+Figma interface storyboard  
+Wiki
 
 ### Xindi8
 > UserBacklog  
