@@ -1,6 +1,4 @@
-# Entrant User Account
-
-## Browse Events
+# Browse Events
 
 ![EntrantAccountEvents](https://github.com/user-attachments/assets/e8fd7487-2c35-403f-9178-ff0bd284dec6)
 
@@ -26,7 +24,7 @@ After registering, the user may also cancel the registration in the same view.
 
 The user will be able to see that they are registered for the event.
 
-## Saved
+# Saved
 
 ![EntrantAccountSaved](https://github.com/user-attachments/assets/db515f5b-501c-415d-97b5-3b68df406ba0)
 
@@ -42,7 +40,7 @@ If the user has been selected, they will receive an invitation. Clicking on the 
 If the user accepts, they will see the changes in their saved menu. If they decline, the invitation will be forwarded to another user on 'waitlist'
 > * The software shall select another entrant if a winner declines their lottery result
 
-## Notifications
+# Notifications
 
 ![EntrantAccountNotifications](https://github.com/user-attachments/assets/d1816fde-0f74-44ca-8736-58992172382a)
 
@@ -52,7 +50,7 @@ The user can receive notifications from organizers and/or admins. They can filte
 > * The software shall notify entrants if they win the lottery for an event
 > * The software shall notify entrants if they lose the lottery for an event
 
-## Profile
+# Profile
 
 ![EntrantAccountProfile](https://github.com/user-attachments/assets/79440de4-0d82-4cfd-bfe0-cd4d7d9c55cd)
 
