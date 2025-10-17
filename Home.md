@@ -35,5 +35,5 @@ Wiki
 
 ### Xindi8
 > UserBacklog  
-GitHub Issues 
+GitHub Issues  
 CRC Cards
