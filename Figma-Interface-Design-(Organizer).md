@@ -25,7 +25,7 @@ On opening the app, the user is prompted to sign up. If they've already signed u
 
 # Events
 
-![OrganizerAccountEvents](https://github.com/user-attachments/assets/3949768e-d7bd-4153-96a3-312b110dced5)
+![OrganizerAccountEvents](https://github.com/CMPUT301F25dimsum/dimsum-dumplings/blob/master/doc/figma/OrganizerAccountEvents.jpg)
 
 The user may navigate to this menu via the footer.
 
@@ -57,7 +57,7 @@ If a registrant cancels, the app will automatically invite another participant w
 ![OrganizerAccountNotices](https://github.com/user-attachments/assets/e3b81086-6e08-44d7-b8e9-77b9d89032ad)
 
 The user can navigate to this menu via the footer.
-
+[text](url)
 An organizer can receive notifications from Admin regarding event deletion or updates. 
 
 # Profile 
