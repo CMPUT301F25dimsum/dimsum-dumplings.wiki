@@ -6,8 +6,11 @@ All the classes we think that's needed for the CRC card
 
 
 
-# Another Class
+# Entrants
 
 /// INSERT IMAGE
 
 Description if you want... (maybe unnecessary)
+
+# Events
+
