@@ -48,6 +48,7 @@ The organizer can draw at their discretion, which will randomly select participa
 > * US 02.06.03 The software should allow organizers to see the entrants list of the events they host
 
 If a registrant cancels, the app will automatically invite another participant with waitlisted status. The organizer can also select participants with 'invited' status and force a cancelation. The organizer can view cancelled participants. 
+> * US 02.06.04 The software should allow organizers to cancel the entrants who didnt sign up
 > * US 02.07.03 The software should allow organizers to send messages to all cancelled entrants
 > * US 02.05.03 The software should select another applicant from the waitlist if a previously selected applicant rejects their invitation
 > * US 02.06.02 The software should allow organizers to see a list of cancelled entrants
