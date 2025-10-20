@@ -12,6 +12,7 @@ Figma interface storyboard
 > UserBacklog  
 GitHub Issues  
 CRC cards  
+Wiki update
 
 ### JohnAlva01
 > UserBacklog  
@@ -37,3 +38,4 @@ Wiki
 > UserBacklog  
 GitHub Issues  
 CRC Cards
+Wiki update
