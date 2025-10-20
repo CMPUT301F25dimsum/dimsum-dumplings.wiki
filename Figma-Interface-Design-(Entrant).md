@@ -9,6 +9,7 @@ When the entrant opens the app for the first time, they will be prompted to sign
 > * US 01.07.01 Device identification instead of password
 
 This brings the entrant to the 'events' page, where they can sort events by availability and filter tags. 
+> * US 01.01.03 The software should display open events with open waiting collections
 > * US 01.01.04 The software may filter open events by entrants' interests and availability before displaying
 > * US 01.05.04 The software should record and display the number of entrants per event
 
