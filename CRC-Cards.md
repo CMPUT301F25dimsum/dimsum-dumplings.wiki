@@ -51,11 +51,11 @@
 <table>
 <tr>
 <td align="center">
-  <img width="648" height="577" alt="image" src="https://github.com/user-attachments/assets/277d549a-d0b9-4403-a569-69a7274922bb" />
+  <img width="280" src="https://github.com/user-attachments/assets/277d549a-d0b9-4403-a569-69a7274922bb" />
   <br><sub>Image</sub>
 </td>
 <td align="center">
-  <img width="467" height="434" alt="image" src="https://github.com/user-attachments/assets/08b5f4c3-1d46-4498-b3f7-7f4f39a094e6" />
+  <img width="280" src="https://github.com/user-attachments/assets/08b5f4c3-1d46-4498-b3f7-7f4f39a094e6" />
   <br><sub>Notifer</sub>
 </td>
 <td align="center">
