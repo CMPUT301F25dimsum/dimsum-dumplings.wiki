@@ -1,4 +1,4 @@
-## Class
+## Classes
 
 
 <table>
@@ -46,10 +46,6 @@
 </table>
 
 </details>
-
-
-## Another Class
-
 
 <table>
 <tr>
