@@ -52,11 +52,11 @@
 <tr>
 <td align="center">
   <img width="648" height="577" alt="image" src="https://github.com/user-attachments/assets/277d549a-d0b9-4403-a569-69a7274922bb" />
-  <br><sub>Another-01</sub>
+  <br><sub>Image</sub>
 </td>
 <td align="center">
-  <img width="280" src="https://github.com/user-attachments/assets/a0dd9801-d5bc-4d74-a1e2-167bfd46bfc0" alt="Another 2">
-  <br><sub>Another-02</sub>
+  <img width="467" height="434" alt="image" src="https://github.com/user-attachments/assets/08b5f4c3-1d46-4498-b3f7-7f4f39a094e6" />
+  <br><sub>Notifer</sub>
 </td>
 <td align="center">
   <img width="280" src="https://github.com/user-attachments/assets/e55ff07c-5f29-4037-b893-a9c00599d378" alt="Another 3">
