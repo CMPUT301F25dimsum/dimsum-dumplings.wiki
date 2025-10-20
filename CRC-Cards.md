@@ -51,7 +51,7 @@
 <table>
 <tr>
 <td align="center">
-  <img width="443" height="399" alt="image" src="https://github.com/user-attachments/assets/891449fd-daf6-4339-ad83-bb30e6ccf7f0" />
+  <img width="648" height="577" alt="image" src="https://github.com/user-attachments/assets/277d549a-d0b9-4403-a569-69a7274922bb" />
   <br><sub>Another-01</sub>
 </td>
 <td align="center">
