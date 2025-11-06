@@ -6,36 +6,43 @@
 > UserBacklog  
 GitHub issues  
 Figma interface design  
-Figma interface storyboard 
+Figma interface storyboard  
+Events  
+QR  
  
 ### Eric-C-CS
 > UserBacklog  
 GitHub Issues  
 CRC cards  
-Wiki update
+Wiki update  
+Notification Filter bar   
 
 ### JohnAlva01
 > UserBacklog  
 GitHub Issues  
 Figma interface design  
-Figma interface storyboard 
+Figma interface storyboard  
+Profiles  
 
 ### justinliu106
 > UserBacklog  
 GitHub Issues  
 Figma interface design  
 Figma interface storyboard  
-Wiki
+Wiki  
+Lottery  
 
 ### wjlee1
 > UserBacklog  
 GitHub Issues  
 Figma interface design  
 Figma interface storyboard  
-Wiki
+Wiki  
+Notifications  
 
 ### Xindi8
 > UserBacklog  
 GitHub Issues  
 CRC Cards
-Wiki update
+Wiki update  
+Profile Sign up  
