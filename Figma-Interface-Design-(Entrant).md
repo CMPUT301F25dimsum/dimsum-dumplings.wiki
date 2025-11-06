@@ -44,7 +44,7 @@ If the user accepts, they will see the changes in their saved menu. If they decl
 
 # Notifications
 
-![EntrantAccountNotifications](https://github.com/user-attachments/assets/d1816fde-0f74-44ca-8736-58992172382a)
+![EntrantAccountNotifications](https://github.com/user-attachments/assets/3cb5f09d-ac31-403a-9730-5f56e0be0786)
 
 The user may navigate to this menu via the footer.
 
