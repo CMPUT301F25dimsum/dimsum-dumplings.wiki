@@ -1,1 +1,1 @@
-Whoever touches the UML last paste here
+![UML Diagram](https://github.com/CMPUT301F25dimsum/dimsum-dumplings/blob/master/doc/LotteryAppUML.png)
