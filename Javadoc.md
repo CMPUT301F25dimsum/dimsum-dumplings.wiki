@@ -1,0 +1,1 @@
+[Javadoc](https://cmput301f25dimsum.github.io/dimsum-dumplings/com/example/lotteryapp/reusecomponent/package-summary.html)
