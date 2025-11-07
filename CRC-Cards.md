@@ -54,7 +54,7 @@
   <br><sub>Image</sub>
 </td>
 <td align="center">
-  <img width="280" src="https://github.com/user-attachments/assets/08b5f4c3-1d46-4498-b3f7-7f4f39a094e6" />
+  <img width="280"src="https://github.com/user-attachments/assets/b2c4447e-a7f9-4075-b0d1-73a7a3a1aa8f" />
   <br><sub>Notifer</sub>
 </td>
 <td align="center">
