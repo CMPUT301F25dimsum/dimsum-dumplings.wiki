@@ -55,7 +55,7 @@
 </td>
 <td align="center">
   <img width="280"src="https://github.com/user-attachments/assets/b2c4447e-a7f9-4075-b0d1-73a7a3a1aa8f" />
-  <br><sub>Notifer</sub>
+  <br><sub>Notification</sub>
 </td>
 <td align="center">
   <img width="280" src="https://github.com/user-attachments/assets/e55ff07c-5f29-4037-b893-a9c00599d378" alt="Another 3">
