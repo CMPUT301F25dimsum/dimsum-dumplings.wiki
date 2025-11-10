@@ -1,5 +1,5 @@
 # View Profiles
-![AdminProfile](https://github.com/user-attachments/assets/e3f8eb84-3bc7-4a7d-810a-cc29859ae661)
+![AdminProfile](https://github.com/user-attachments/assets/e234af4f-153a-4bb6-8183-b2c63d275eb5)
 An admin can navigate to this page via the footer
 
 The admin can view profiles of other users and remove them on this page
@@ -8,7 +8,9 @@ The admin can view profiles of other users and remove them on this page
 > * US 03.02.01 The software should allow administrators to remove profiles.
 
 # Events
-![AdminEvents](https://github.com/user-attachments/assets/dbcc9ad9-62bb-4623-889b-e4b66816cca7)
+
+![AdminEvents](https://github.com/user-attachments/assets/cef6540c-d963-412a-a244-3cad1c7aa51a)
+
 An admin can navigate to this page via the footer
 
 An admin can browse a list of events posted by organizers.
