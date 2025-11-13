@@ -24,8 +24,7 @@ On opening the app, the user is prompted to sign up. If they've already signed u
 > * US 02.04.01 The software should allow organizers to upload images/posters on an event details page
 
 # Events
-
-![OrganizerAccountEvents](https://github.com/CMPUT301F25dimsum/dimsum-dumplings/blob/master/doc/figma/OrganizerAccountEvents.jpg)
+![OrganizerAccountEvents](https://github.com/user-attachments/assets/bbadd687-6739-4e17-adc4-94d91608c8e5)
 
 The user may navigate to this menu via the footer.
 
