@@ -27,7 +27,7 @@
   <br><sub>Firebase Service</sub>
 </td>
 <td align="center">
-  <img width="280" src="https://github.com/user-attachments/assets/18c0a812-36e7-421b-9dd8-06bf1b7f156f" alt="Class 6">
+  <img width="280" src="https://github.com/user-attachments/assets/fd79a0e5-b68c-4d0f-adcc-87c2bc204a37" alt="Class 6"/>
   <br><sub>OrganizerView</sub>
 </td>
 </tr>
@@ -41,7 +41,10 @@
   <img width="280" src="https://github.com/user-attachments/assets/cfcb478a-b738-40b2-9e44-c07b46f1a82a" alt="Class 8">
   <br><sub>EntrantView</sub>
 </td>
-<td></td>
+<td align="center">
+  <img width="280" src="https://github.com/user-attachments/assets/f39cc5cd-8c49-4d0d-9ca5-c4703d6d8cdd" alt="Class 9"/>
+  <br><sub>LotteryEntrant</sub>
+</td>
 </tr>
 </table>
 
@@ -73,14 +76,14 @@
   <br><sub>QRcode generator</sub>
 </td>
 <td align="center">
-  <img width="280" src="https://github.com/user-attachments/assets/87991540-ff00-4623-9843-f26f8a8675ec" alt="Another 6">
+  <img width="280" src="https://github.com/user-attachments/assets/70bc092c-9e2a-4882-b571-0fcf7a98522d" alt="Another 6"/>
   <br><sub>LotterySystem</sub>
 </td>
 </tr>
 
 <tr>
 <td align="center">
-  <img width="280" src="https://github.com/user-attachments/assets/1bbc265b-cede-485d-bb87-4c38932c2276" alt="Another 7">
+  <img width="280" src="https://github.com/user-attachments/assets/66544c12-35b8-4dd3-a63f-77c7b28a5397" alt="Another 7"/>
   <br><sub>Profiles</sub>
 </td>
 <td align="center">
