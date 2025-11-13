@@ -1,1 +1,2 @@
-![UML Diagram](https://github.com/CMPUT301F25dimsum/dimsum-dumplings/blob/master/doc/LotteryAppUML.png)
+
+<img width="2788" alt="LotteryAppUML drawio" src="https://github.com/user-attachments/assets/0bde4ba8-59e5-4506-aae4-322b8d67cf1a" />
