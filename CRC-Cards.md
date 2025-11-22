@@ -1,6 +1,10 @@
 ## Classes
 
+### Updated Design
+![newcrc](https://github.com/user-attachments/assets/c3120052-2f05-49b7-a973-28594956be00)
 
+
+### Original Design
 <table>
 <tr>
 <td align="center">
