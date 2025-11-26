@@ -45,4 +45,5 @@ Notifications
 GitHub Issues  
 CRC Cards
 Wiki update  
-Profile Sign up  
+Profiles 
+Sign up  
