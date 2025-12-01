@@ -1,1 +1,1 @@
-<img width="3139" alt="LotteryAppUML drawio (3)" src="https://github.com/user-attachments/assets/dae6146a-5df5-4e88-9b0f-1508c859397b" />
+<img width="3143" alt="image" src="https://github.com/user-attachments/assets/573dd3e3-3272-49b4-a725-82726e750976" />
