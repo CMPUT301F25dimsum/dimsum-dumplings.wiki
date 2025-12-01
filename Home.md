@@ -39,6 +39,10 @@ Figma interface design
 Figma interface storyboard  
 Wiki  
 Notifications  
+Deleting Profile  
+Database Profiles  
+Lottery System  
+Event Display  
 
 ### Xindi8
 > UserBacklog  
