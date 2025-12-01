@@ -50,4 +50,5 @@ GitHub Issues
 CRC Cards
 Wiki update  
 Profiles 
-Sign up  
+Sign up
+UML  
